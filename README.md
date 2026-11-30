@@ -75,8 +75,7 @@ There are four narrated videos of the finished app:
 - **The screens.** The app, screen by screen.
 - **Usability.** Eight choices that make an AI feature trustworthy.
 
-Watch the architecture video before chapter 3, and the codebase video after chapter 14. The
-videos live in the `showroom-walkthrough` folder next to this one, under `videos/`.
+Watch the architecture video before chapter 3, and the codebase video after chapter 14.
 
 ## Prerequisites
 
